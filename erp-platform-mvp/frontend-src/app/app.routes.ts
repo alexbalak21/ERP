@@ -1,0 +1,9 @@
+import { Routes } from '@angular/router';
+import { DictionaryComponent } from './dictionary.component';
+import { ObjectComponent } from './object.component';
+
+export const routes: Routes = [
+  { path: '', pathMatch: 'full', redirectTo: 'dictionary' },
+  { path: 'dictionary', component: DictionaryComponent },
+  { path: 'object/:code', component: ObjectComponent },
+];

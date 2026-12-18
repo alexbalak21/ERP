@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/erp
+    username: erp
+    password: erp
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+server:
+  port: 8080

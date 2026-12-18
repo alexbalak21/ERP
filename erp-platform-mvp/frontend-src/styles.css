@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Segoe UI, Roboto, sans-serif; background: #f4f6f9; color: #1d2733; }
+.shell { display: flex; min-height: 100vh; }
+aside { width: 220px; background: #14233a; color: #cfd8e6; padding: 16px 0; flex-shrink: 0; }
+aside h2 { margin: 0 16px 16px; color: #fff; font-size: 18px; }
+aside .grp { padding: 14px 16px 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #7f93b0; }
+aside a { display: block; padding: 8px 16px 8px 24px; color: inherit; text-decoration: none; }
+aside a:hover { background: #1d3150; }
+aside a.active { background: #2563eb; color: #fff; }
+main { flex: 1; padding: 24px; min-width: 0; }
+h1 { margin: 0 0 16px; font-size: 22px; }
+h3 { margin: 0 0 12px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.card { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 14px; }
+th { text-align: left; color: #5b6b7f; font-weight: 600; border-bottom: 2px solid #e3e8ef; padding: 6px 8px; }
+td { padding: 6px 8px; border-bottom: 1px solid #eef1f5; }
+tr.sel td { background: #e8f0fe; }
+tbody tr:hover td, table tr:hover td { cursor: pointer; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+input, select, textarea { padding: 7px 9px; border: 1px solid #c8d1dd; border-radius: 6px; font: inherit; }
+button { padding: 7px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; font: inherit; }
+button:hover { background: #1d4fd0; }
+button.link { background: none; color: #c0392b; padding: 2px 6px; }
+button.danger { background: #c0392b; }
+.field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; font-size: 14px; }
+.field span { color: #5b6b7f; }
+.field input[type=checkbox] { width: 18px; height: 18px; align-self: flex-start; }
+.banner { padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; }
+.banner.err { background: #fdecea; color: #a12622; }
+.banner.ok { background: #e6f4ea; color: #1e6b34; }
+.pill { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: #fde8c8; color: #8a5a00; }
+.pill.pub { background: #d6f2de; color: #1e6b34; }
+.muted { color: #8a97a8; }
